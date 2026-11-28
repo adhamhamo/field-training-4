@@ -73,7 +73,7 @@ h1 {
     margin-top: 10px;
     border:none;
 }
-button:hover {
+.btn:hover {
     border-radius: 50px;
     background: linear-gradient(red , black , orange);
     transition: 2s;
